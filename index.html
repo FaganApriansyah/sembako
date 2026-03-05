@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pemesanan Sembako</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🛒 Pemesanan Sembako</h1>
+
+<div class="form-user">
+<input id="nama" placeholder="Nama Pembeli">
+<input id="hp" placeholder="No HP">
+<input id="alamat" placeholder="Alamat">
+</div>
+
+<h2>Pilih Produk</h2>
+
+<div class="produk">
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+<h3>Beras</h3>
+<p>Rp 15000</p>
+<input type="number" id="beras" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png">
+<h3>Gula</h3>
+<p>Rp 12000</p>
+<input type="number" id="gula" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/2935/2935394.png">
+<h3>Minyak</h3>
+<p>Rp 16000</p>
+<input type="number" id="minyak" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/590/590685.png">
+<h3>Telur</h3>
+<p>Rp 20000</p>
+<input type="number" id="telur" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/2718/2718224.png">
+<h3>Mie Instan</h3>
+<p>Rp 3500</p>
+<input type="number" id="mie" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/686/686589.png">
+<h3>Tepung</h3>
+<p>Rp 10000</p>
+<input type="number" id="tepung" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/4149/4149676.png">
+<h3>Garam</h3>
+<p>Rp 2000</p>
+<input type="number" id="garam" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+<h3>Susu</h3>
+<p>Rp 12000</p>
+<input type="number" id="susu" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/924/924514.png">
+<h3>Kopi</h3>
+<p>Rp 5000</p>
+<input type="number" id="kopi" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/415/415733.png">
+<h3>Teh</h3>
+<p>Rp 6000</p>
+<input type="number" id="teh" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/590/590686.png">
+<h3>Kecap</h3>
+<p>Rp 8000</p>
+<input type="number" id="kecap" value="0">
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png">
+<h3>Sarden</h3>
+<p>Rp 10000</p>
+<input type="number" id="sarden" value="0">
+</div>
+
+</div>
+
+<div class="total">
+<h2>Total Harga</h2>
+<p id="totalHarga">Rp 0</p>
+<button onclick="kirim()">Kirim Pesanan</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
